@@ -45,7 +45,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs text-muted-foreground uppercase tracking-wider mb-1">Location</p>
-                  <p className="font-medium text-sm">Budapest (Erasmus) · Hamburg, Germany</p>
+                  <p className="font-medium text-sm">Hamburg, Germany</p>
                 </div>
               </div>
             </div>

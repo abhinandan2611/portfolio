@@ -27,7 +27,7 @@ export default function About() {
                 <MapPin className="text-primary w-5 h-5" />
                 <div>
                   <p className="text-xs text-muted-foreground">Location</p>
-                  <p className="font-medium">Budapest (Erasmus) · Hamburg</p>
+                  <p className="font-medium">Hamburg, Germany</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 rounded-lg bg-card/50 border border-white/5">

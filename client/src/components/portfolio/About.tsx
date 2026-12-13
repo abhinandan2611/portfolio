@@ -19,7 +19,7 @@ export default function About() {
               I am a detail-oriented and results-driven <strong className="text-white">Data Analyst</strong> with almost 2 years of experience in delivering actionable business intelligence solutions, primarily in the banking domain.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              Currently pursuing my <strong className="text-white">MSc in Business Intelligence and Data Science</strong> in Hamburg, Germany. I specialize in building interactive dashboards, designing ETL pipelines, and translating complex datasets into strategic insights.
+              Currently pursuing my <strong className="text-white">MSc in Business Intelligence and Data Science</strong> in Hamburg, Germany, with an Erasmus semester at Corvinus University of Budapest. I specialize in building interactive dashboards, designing ETL pipelines, and translating complex datasets into strategic insights.
             </p>
             
             <div className="grid grid-cols-2 gap-4 mt-8">
@@ -27,7 +27,7 @@ export default function About() {
                 <MapPin className="text-primary w-5 h-5" />
                 <div>
                   <p className="text-xs text-muted-foreground">Location</p>
-                  <p className="font-medium">Hamburg, Germany</p>
+                  <p className="font-medium">Budapest (Erasmus) · Hamburg</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 rounded-lg bg-card/50 border border-white/5">

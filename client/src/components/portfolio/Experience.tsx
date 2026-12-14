@@ -67,10 +67,10 @@ const education = [
   },
   {
     school: "Presidency University",
-    degree: "Bachelor of Technology in Electronics and Communication",
+    degree: "Bachelor of Technology in Electronics and Communication Engineering",
     period: "2019 - 2023",
     location: "Bangalore, India",
-    description: "Bachelor's degree in electronics and communication.",
+    description: "Bachelor's degree in Electronics and Communication Engineering.",
     type: "edu"
   }
 ];

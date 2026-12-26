@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, ShoppingCart, Users, TrendingUp, BarChart2, Car, Database, Lock, FlaskConical } from "lucide-react";
+import { ExternalLink, Github, ShoppingCart, Users, BarChart2, Car, Database, FlaskConical } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -40,16 +40,6 @@ const projects = [
     tech: ["Power BI", "DAX", "Power Query", "Data Modeling"],
     highlights: ["Attrition Analysis", "Diversity Metrics", "Strategic Planning Support"],
     link: "https://github.com/abhinandan2611/HR-Analytics-Dashboard"
-  },
-  {
-    title: "Loan Default Risk Analysis",
-    category: "Client Project · Banking (via SLK Software)",
-    icon: TrendingUp,
-    description: "Quantitative risk dashboard for a large banking client, analyzing default probabilities and computing risk metrics (VaR) with statistical modeling.",
-    tech: ["Python", "Statistical Modeling", "Power BI", "ETL"],
-    highlights: ["Risk Indicators", "18% Accuracy Improvement", "32M+ Records Processed"],
-    link: "",
-    confidential: true
   },
   {
     title: "Sales Employee Dashboard",
@@ -123,12 +113,6 @@ export default function Projects() {
                     <Button variant="ghost" className="w-full justify-between hover:bg-white/5 group" asChild>
                       <a href={project.link} target="_blank" rel="noopener noreferrer">
                         View on GitHub <Github className="w-4 h-4 group-hover:scale-110 transition-transform" />
-                      </a>
-                    </Button>
-                  ) : "confidential" in project && project.confidential ? (
-                    <Button variant="ghost" className="w-full justify-between hover:bg-white/5 group" asChild>
-                      <a href="#contact">
-                        Confidential · Details on request <Lock className="w-4 h-4 group-hover:scale-110 transition-transform" />
                       </a>
                     </Button>
                   ) : (

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, ShoppingCart, Users, TrendingUp, BarChart2, Car, Database, Lock } from "lucide-react";
+import { ExternalLink, Github, ShoppingCart, Users, TrendingUp, BarChart2, Car, Database, Lock, FlaskConical } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -13,6 +13,15 @@ const projects = [
     tech: ["Python", "Pandas", "SQL Server", "SQLAlchemy", "Pytest", "Power BI"],
     highlights: ["Incremental loads with bad-record quarantine", "Star schema: 1 fact + 6 dimensions", "98% test coverage, audit logging"],
     link: "https://github.com/abhinandan2611/Ecommerce-Sales-ETL-Pipeline"
+  },
+  {
+    title: "Loan Default Hypothesis Testing",
+    category: "Statistical Analysis · Banking",
+    icon: FlaskConical,
+    description: "Tested six hypotheses on what separates defaulters from good borrowers, using 682 loans and about 1M transactions from a Czech bank, with PostgreSQL views feeding the analysis in Python.",
+    tech: ["Python", "PostgreSQL", "SciPy", "Pandas", "Jupyter"],
+    highlights: ["Mann-Whitney, Welch's t, Fisher, Kruskal-Wallis, Wilcoxon, Spearman", "Effect sizes, 95% CIs and Holm correction", "Defaulters held ~6,800 CZK less before the loan"],
+    link: "https://github.com/abhinandan2611/Loan_Default_Hypothesis_testing"
   },
   {
     title: "Customer Shopping Behavior Analysis",
